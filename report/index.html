@@ -24,7 +24,7 @@ button:focus-visible{outline:3px solid #7fb8a6;outline-offset:2px}
 /* 真正的網頁在 Apps Script，這裡只負責拿來顯示。不能帶 Google 帳號（omit）：手機登入好幾個帳號時，帶了會被 Google 改成打不開的網址。
    # 後面的代碼只會送給 Apps Script，不會送到放這個網頁的地方 */
 (function () {
-  var AT = 'https://script.google.com/macros/s/AKfycbzMWHgJa5Mg2oIywK2we_QPE9u0MMrgJSIDosF51TWirQtQbH34LGv8DLb1Gd53QNqJ/exec', NEED = 'k', LOST = '這個網址不完整。請從內部管理站按「開始推廣回報」，或向辦公室拿最新的填寫連結。', box = document.getElementById('box'), q = {}, slow = 0;
+  var AT = 'https://script.google.com/macros/s/AKfycbzMWHgJa5Mg2oIywK2we_QPE9u0MMrgJSIDosF51TWirQtQbH34LGv8DLb1Gd53QNqJ/exec', NEED = 'k', LOST = '這個網址不完整。請從營運戰情室按「開始推廣回報」，或向辦公室拿最新的填寫連結。', box = document.getElementById('box'), q = {}, slow = 0;
   function say(text, retry) {
     var p = document.createElement('p'), b = document.createElement('button');
     p.textContent = text; box.replaceChildren(p);
