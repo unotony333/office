@@ -1,0 +1,16 @@
+{
+  "name": "營運戰情室",
+  "short_name": "戰情室",
+  "lang": "zh-Hant",
+  "display": "standalone",
+  "background_color": "#f4f8f6",
+  "theme_color": "#14614c",
+  "icons": [
+    {
+      "src": "icons/night.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
